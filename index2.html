@@ -1,0 +1,45 @@
+<!-- // console.log and innerHTML
+
+// 11 & 12 & // Q18
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div id="sum"></div>
+    <div id="sum1"></div>
+    <div id="sum2"></div>
+    <div id="mark"></div>
+    <script>
+        let a = 15
+        let b = 3
+        let sum = a * b
+        let result = document.getElementById("sum").innerHTML = "15 * 3 = " + sum;
+    </script>
+    <script>
+        let c = 5
+        let d = 10
+        let sum1 = c + d
+        let result1 = document.getElementById("sum1").innerHTML = "5 + 10 = " + sum1;
+    </script>
+    <script>
+        let mark = 75
+
+        if (mark >= 75) {
+            let result10 = document.getElementById("mark").innerHTML = "PASSED = " + mark;
+        }
+        else {
+            let result11 = document.getElementById("mark").innerHTML = "FAILED" + mark;
+        }
+    </script>
+
+</body>
+
+</html>
